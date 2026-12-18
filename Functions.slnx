@@ -1,6 +1,8 @@
 <Solution>
+  <Folder Name="/.gitignore/" />
   <Project Path="Functions/Functions.csproj" Id="585cdc11-df20-4c80-96f8-17c58a0bea55" />
   <Project Path="Inheritance/Inheritance.csproj" Id="35b1306b-913c-45b4-9495-26e36cb0b824" />
   <Project Path="Loop/Loop.csproj" Id="53c7693d-8923-42bc-a3bb-20b22cf14e33" />
   <Project Path="oop/oop.csproj" Id="65a13453-34fc-4eb6-a5e2-65bd5f566325" />
+  <Project Path="ooplayer/ooplayer.csproj" Id="bb321e92-67f6-4be2-bac4-1cb7afeb2b49" />
 </Solution>
